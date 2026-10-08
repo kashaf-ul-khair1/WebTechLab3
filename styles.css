@@ -92,4 +92,32 @@ input[type="email"] {
   background: #f0f6ff;
 }
 
+a, button {
+  transition: background 0.2s, color 0.2s;
+}
+a:hover {
+  text-decoration: underline;
+}
+nav a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+}
+ 
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+}
+ 
+.tags li:nth-child(even) {
+  background: #e7f7f1;
+}
+#timeline li:first-child {
+  font-weight: 700;
+}
+#timeline li:last-child {
+  color: var(--accent);
+}
+
 
