@@ -6,9 +6,9 @@
     <title>My Profile</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
     <a href="#main-content" class="skip-link">Skip to main content</a>
-<header>
+<header class="site-header">
   <h1>Kashaf Ul Khair Khalid</h1>
   <nav>
     <a href="#about">About</a>
@@ -17,8 +17,8 @@
     <a href="#contact">Contact</a>
   </nav>
 </header>
-<main>
-  <article id="about">
+<main id="main-content">
+  <article id="about" class="card" >
   <h2>About Me</h2>
   <figure>
     <img src="polarbear.webp" alt="Photo of Ice Bear" width="180">
@@ -30,9 +30,9 @@
   </blockquote>
 </article>
 
-  <section id="skills">
+  <section id="skills" class="card" >
   <h2>Skills I'm Building This Semester</h2>
-  <ul>
+  <ul class="tags">
     <li>C++</li>
     <li>Java</li>
     <li>Sql</li>
@@ -41,7 +41,7 @@
   </ul>
 </section>
 
-  <section id="timeline">
+  <section id="timeline" class="card">
   <h2>My Timeline So Far</h2>
   <ol>
     <li>Completed Lab 1</li>
@@ -50,12 +50,12 @@
   </ol>
 </section>
 
-<aside>
+<aside class="card fun-fact">
   <h2>Fun Fact</h2>
   <p>My favorite animal is the POLAR BEAR.</p>
 </aside>
 
-<section id="media">
+<section id="media" class="card">
   <h2>A Short Clip</h2>
   <video controls width="480">
     <source src="sempro.webm" type="video/webm">
@@ -65,7 +65,7 @@
   <p><strong>Transcript summary:</strong> This is a 5-minute video about my Python Sorting Visualizer project. It shows how the project works & including different sorting algorithms.</p>
 </section>
 
-  <section id="contact">
+  <section id="contact" class="card">
   <h2>Contact Me</h2>
   <form id="contact-form">
     <fieldset>
