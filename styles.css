@@ -183,3 +183,15 @@ button:hover {
   filter: brightness(1.15);
 }
 
+/* TEMPORARY */
+.demo-a {
+  margin-bottom: 40px;
+}
+
+.demo-b {
+  margin-top: 20px;
+}
+.demo-wrap {
+  display: flex;
+  flex-direction: column;
+}
