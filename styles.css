@@ -183,15 +183,24 @@ button:hover {
   filter: brightness(1.15);
 }
 
-/* TEMPORARY */
-.demo-a {
-  margin-bottom: 40px;
+nav a {
+  display: inline-block;
+  border-radius: 6px;
 }
-
-.demo-b {
-  margin-top: 20px;
+ 
+img,
+video {
+  max-width: 100%;
+  height: auto;
 }
-.demo-wrap {
-  display: flex;
-  flex-direction: column;
+figure {
+  margin: 0;
+}
+figcaption {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.card img {
+  border-radius: var(--radius);
 }
