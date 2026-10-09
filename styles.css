@@ -145,16 +145,11 @@ a[href^="http"]::after {
   color: #fff;
 }
 
-/* ---- TEMPORARY EXPERIMENT: delete after Step 2.10 ---- */
-p {
-     color: red; 
-  }
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px var(--space);
+}
 
-.card p {
-     color: blue;
-        }
-#about p {
-     color: green; 
-    }
 
 
